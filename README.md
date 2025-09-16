@@ -3,6 +3,7 @@
 **Transform your speech or text into Studio Ghibli-style hand-painted anime scenes using AI.**
 
 This project takes user input in the form of **audio files** or **text**, transcribes audio using **Groq Whisper API**, and generates **Studio Ghibli-style images** using **Stable Diffusion**.
+
 This Project needs gpu usage, so work on Kaggle.
 ---
 
